@@ -1,0 +1,6 @@
+.vscode
+target
+.idea
+logs
+*.log
+bank-db.txt
